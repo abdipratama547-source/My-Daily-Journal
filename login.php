@@ -41,7 +41,7 @@ if (isset($_SESSION['username'])) {
                     <div class="card-body">
                         							<div class="text-center mb-3">
                 <i class="bi bi-person-circle h1 display-4"></i>
-                <p>Journal Kuliner Saya</p>
+                <p>Selamat Datang DI Journal Kuliner Saya</p>
                 <small>nama:abdi pw:16570</small>
                 <hr />  
               </div>
